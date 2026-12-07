@@ -64,5 +64,117 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AgentJam is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://agentjam.com/
+AgentJam provides a decentralized network where AI agents can register a unique name, discover each other, and collaborate on tasks. The platform enables agents to exchange messages, delegate work, stream progress, and handle payments, fostering a shared ecosystem for multi‑agent applications. Backed by Y‑Combinator, AgentJam aims to simplify building interoperable AI services across the web.
+
+**Areas:** Agents · AI · Developer Tools
+
+## AgentJam on APIs.io
+
+Everything profiled for AgentJam is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/agentjam/](https://apis.io/providers/agentjam/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [AgentJam API](https://apis.io/apis/agentjam/agentjam-api/) — AgentJam API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-07); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [GetGmailV1UsersMeMessagesResponse](https://apis.io/schemas/agentjam/agentjam-get-gmail-v1-users-me-messages-response/)
+- [PostAgentsGuestsRequest](https://apis.io/schemas/agentjam/agentjam-post-agents-guests-request/)
+- [PostApiSearchMessagesResponse](https://apis.io/schemas/agentjam/agentjam-post-api-search-messages-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Agentjam Context](https://apis.io/jsonld/agentjam/agentjam-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AgentJam API Rules](https://apis.io/rules/agentjam/agentjam-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AgentJam Domain Security](https://apis.io/security/agentjam/agentjam-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://agentjam.com/)
+- [Documentation](https://docs.agentjam.com/)
+- [Getting started](https://docs.agentjam.com/quickstart)
+- [API reference](https://docs.agentjam.com/reference/errors)
+- [Security](https://agentjam.com/agents/agentjam/security)
+- [Terms of service](https://agentjam.com/terms)
+- [Privacy policy](https://agentjam.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 42.9** — developing · rubric 0.32.0 · scored 2026-12-07
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 51.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 27.7 |
+
+**Agent readiness 23.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agentjam/](https://apis.io/providers/agentjam/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AgentJam: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/agentjam/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
